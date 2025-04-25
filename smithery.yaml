@@ -1,0 +1,26 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+
+startCommand:
+  type: stdio
+  configSchema:
+    # JSON Schema defining the configuration options for the MCP.
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        description: Your Sketchfab API key
+    description: Configuration for Sketchfab MCP Server
+  commandFunction:
+    # A JS function that produces the CLI command based on the given config to start the MCP on stdio.
+    |-
+    (config) => ({
+      command: 'node',
+      args: ['build/index.js', '--api-key', config.apiKey],
+      env: {
+        SKETCHFAB_API_KEY: config.apiKey
+      }
+    })
+  exampleConfig:
+    apiKey: YOUR_SKETCHFAB_API_KEY
