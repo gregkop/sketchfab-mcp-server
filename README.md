@@ -1,4 +1,5 @@
 # Sketchfab MCP Server
+[![smithery badge](https://smithery.ai/badge/@gregkop/sketchfab-mcp-server)](https://smithery.ai/server/@gregkop/sketchfab-mcp-server)
 
 A Model Context Protocol (MCP) server for interacting with Sketchfab's 3D model platform. This MCP allows you to search, view details, and download 3D models from Sketchfab directly through Claude or Cursor.
 
@@ -15,6 +16,15 @@ A Model Context Protocol (MCP) server for interacting with Sketchfab's 3D model 
 
 ## Installation
 
+### Installing via Smithery
+
+To install Sketchfab 3D Model Explorer for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@gregkop/sketchfab-mcp-server):
+
+```bash
+npx -y @smithery/cli install @gregkop/sketchfab-mcp-server --client claude
+```
+
+### Manual Installation
 1. Clone this repository
 2. Install dependencies:
    ```
