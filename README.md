@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/gregkop-sketchfab-mcp-server-badge.png)](https://mseep.ai/app/gregkop-sketchfab-mcp-server)
+
 # Sketchfab MCP Server
 
 A Model Context Protocol (MCP) server for interacting with Sketchfab's 3D model platform. This MCP allows you to search, view details, and download 3D models from Sketchfab directly through Claude or Cursor.
